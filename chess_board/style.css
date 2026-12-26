@@ -1,0 +1,51 @@
+body {
+    background-color: lightgrey;
+}
+h1 {
+    color: #4a2c0f;
+}
+#board {
+    background-color: saddlebrown;
+}
+.light {
+    background-color: #f0d9b5;
+}
+.dark {
+    background-color: rgb(181, 136, 99);
+}
+td {
+    width: 100px;
+    height: 100px;
+    text-align: center;
+}
+
+img {
+    width: 50px;
+}
+.rook{
+    width: 60px;
+}
+.knight{
+    width: 60px;
+}
+.bishop{
+    width: 60px;
+}
+.bishop{
+    width: 55px;
+}
+.knight-white{
+    widht: 50px;
+}
+.queen{
+    width: 45px;
+}
+.queen-black{
+    width: 40px;
+}
+.king{
+    width: 30px;
+}
+.pawn-white{
+    width: 63px;
+}
